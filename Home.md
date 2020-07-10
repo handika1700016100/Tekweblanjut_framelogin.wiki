@@ -31,6 +31,9 @@ Pada kesempatan kali ini saya akan membuat Form Login dengan CI
 ![11](https://user-images.githubusercontent.com/62321356/87176012-ac39aa80-c303-11ea-8b77-3d7d563c8e48.png)
 ![12](https://user-images.githubusercontent.com/62321356/87176017-acd24100-c303-11ea-81c5-be01e0f00228.png)
 
+10. Mengedit bagian Routes.php
+![13](https://user-images.githubusercontent.com/62321356/87176295-1baf9a00-c304-11ea-9e49-31f731ce7d86.png)
+
 
 
 

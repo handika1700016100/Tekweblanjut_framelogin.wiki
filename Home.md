@@ -25,6 +25,12 @@ Pada kesempatan kali ini saya akan membuat Form Login dengan CI
 8. Pada bagian **controllers** kita menambahkan file baru bernama **user.php** dan memberinya isi.
 ![8](https://user-images.githubusercontent.com/62321356/87174862-06397080-c302-11ea-97d8-8e62118c9f30.png)
 
+9. Mengedit dan menambahkan di bagian **content.php,footer.php,header.php, wrapper.php** sbb;
+![9](https://user-images.githubusercontent.com/62321356/87176005-a93eba00-c303-11ea-8a9d-21cf5a30449d.png)
+![10](https://user-images.githubusercontent.com/62321356/87176010-ab087d80-c303-11ea-81dd-381c37f439f3.png)
+![11](https://user-images.githubusercontent.com/62321356/87176012-ac39aa80-c303-11ea-8b77-3d7d563c8e48.png)
+![12](https://user-images.githubusercontent.com/62321356/87176017-acd24100-c303-11ea-81c5-be01e0f00228.png)
+
 
 
 

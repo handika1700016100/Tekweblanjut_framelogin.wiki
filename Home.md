@@ -12,4 +12,5 @@ Pada kesempatan kali ini saya akan membuat Form Login dengan CI
 4. Mengedit bagian nama file **env** menjadi **.env** dan pada line 17 menjadi **CI_ENVIRONMENT = development**
 ![4](https://user-images.githubusercontent.com/62321356/87172801-0421e280-c2ff-11ea-80b9-a26a9398f9bb.png)
 
-5.
+5. Pada baian **Views** kita membuat folder baru dengan nama ** template** yang berisikan content.php,footer.php,header.php, wrapper.php.
+![5](https://user-images.githubusercontent.com/62321356/87173707-5dd6dc80-c300-11ea-91a5-2f4e934ea782.png)

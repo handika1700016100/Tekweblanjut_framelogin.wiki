@@ -1,10 +1,15 @@
 Pada kesempatan kali ini saya akan membuat Form Login dengan CI
 
-1. kita membuat database dahulu.
+1. kita membuat **database** dahulu.
 ![1](https://user-images.githubusercontent.com/62321356/87171887-8ad5c000-c2fd-11ea-81b9-f3775645e018.png)
 
 2. Menggunakan aplikasi Visual Studio Code, kita mengedit bagian **App.php**.
 ![2](https://user-images.githubusercontent.com/62321356/87172169-059edb00-c2fe-11ea-9413-348a67130d49.png)
 
-3. Mengedit bagian Database.php 
+3. Mengedit bagian **Database.php** 
 ![3](https://user-images.githubusercontent.com/62321356/87172477-81992300-c2fe-11ea-96a2-4771c2fb7447.png)
+
+4. Mengedit bagian nama file **env** menjadi **.env** dan pada line 17 menjadi **CI_ENVIRONMENT = development**
+![4](https://user-images.githubusercontent.com/62321356/87172801-0421e280-c2ff-11ea-80b9-a26a9398f9bb.png)
+
+5.

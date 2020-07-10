@@ -22,6 +22,10 @@ Pada kesempatan kali ini saya akan membuat Form Login dengan CI
 7. Menambahkan pada bagian **footer.php**
 ![7](https://user-images.githubusercontent.com/62321356/87174516-7693c200-c301-11ea-85c0-a3547bc225a8.png)
 
+8. Pada bagian **controllers** kita menambahkan file baru bernama **user.php** dan memberinya isi.
+![8](https://user-images.githubusercontent.com/62321356/87174862-06397080-c302-11ea-97d8-8e62118c9f30.png)
+
+
 
 
 

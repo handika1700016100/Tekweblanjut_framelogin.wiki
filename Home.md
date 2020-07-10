@@ -34,6 +34,10 @@ Pada kesempatan kali ini saya akan membuat Form Login dengan CI
 10. Mengedit bagian Routes.php
 ![13](https://user-images.githubusercontent.com/62321356/87176295-1baf9a00-c304-11ea-9e49-31f731ce7d86.png)
 
+11. Mengedit bagian **Register.php**
+![14](https://user-images.githubusercontent.com/62321356/87176897-f2433e00-c304-11ea-8057-596b4cea80d5.png)
+
+
 
 
 

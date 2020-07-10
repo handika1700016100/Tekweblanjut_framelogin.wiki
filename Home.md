@@ -41,11 +41,9 @@ Pada kesempatan kali ini saya akan membuat Form Login dengan CI
 ![16](https://user-images.githubusercontent.com/62321356/87177326-a9d85000-c305-11ea-9442-7a9c72baad5d.png)
 
 13. Tampilan akhir 
-![------------](https://user-images.githubusercontent.com/62321356/87177691-413da300-c306-11ea-9013-8c06668669c5.png)
-![ppppppp](https://user-images.githubusercontent.com/62321356/87177697-43076680-c306-11ea-9d02-40dd86026c84.png)
 ![uuuuu](https://user-images.githubusercontent.com/62321356/87177699-439ffd00-c306-11ea-9bdf-9008cb971eec.png)
-
-
+![ppppppp](https://user-images.githubusercontent.com/62321356/87177697-43076680-c306-11ea-9d02-40dd86026c84.png)
+![------------](https://user-images.githubusercontent.com/62321356/87177691-413da300-c306-11ea-9013-8c06668669c5.png)
 
 
 

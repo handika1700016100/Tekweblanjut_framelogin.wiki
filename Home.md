@@ -37,6 +37,12 @@ Pada kesempatan kali ini saya akan membuat Form Login dengan CI
 11. Mengedit bagian **Register.php**
 ![14](https://user-images.githubusercontent.com/62321356/87176897-f2433e00-c304-11ea-8057-596b4cea80d5.png)
 
+12. Pada bagian **models** menambahkan folder baru yakni **M_User.php** dan memberi isi sbb;
+![16](https://user-images.githubusercontent.com/62321356/87177326-a9d85000-c305-11ea-9442-7a9c72baad5d.png)
+
+
+
+
 
 
 

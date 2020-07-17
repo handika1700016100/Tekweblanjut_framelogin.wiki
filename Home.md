@@ -45,7 +45,7 @@ Pada kesempatan kali ini saya akan membuat Form Login dengan CI
 ![ppppppp](https://user-images.githubusercontent.com/62321356/87177697-43076680-c306-11ea-9d02-40dd86026c84.png)
 ![------------](https://user-images.githubusercontent.com/62321356/87177691-413da300-c306-11ea-9013-8c06668669c5.png)
 
-===================================TAMBAHAN=======================================
+============================= TAMBAHAN ===================================
 
 1. Tambahkan link 'Tambah'  untuk menampilkan form Add Data.
 2. Tambahkan peringatan (alert) "Apakah anda yakin untuk menghapus data?" ketika link Delete di klik
